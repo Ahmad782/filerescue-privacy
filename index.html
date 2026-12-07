@@ -26,10 +26,10 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">FileRescue: Recover Files (package <code>com.mikao.filerescue</code>) · Developer: Mikao · Effective 28 September 2026</p>
+<p class="meta">FileRescue: Recover Files (package <code>com.mikao.filerescue</code>) · Developer: Mikao · Effective 7 December 2026</p>
 
 <div class="card">
-<p><strong>In short:</strong> FileRescue works entirely on your phone. It reads your storage only to find, check, recover and repair files, and it never uploads your files or information about them to us or anyone else. The only internet use is for ads (Google AdMob), app updates through Google Play, and an optional list of our other apps.</p>
+<p><strong>In short:</strong> FileRescue works on your phone. It reads your storage only to find, check, recover, repair and protect files, and it never sends your files or information about them to us. The only exception is the optional Google Drive backup (Pro), which uploads copies to <em>your own</em> Google Drive when you turn it on. Other internet use is for ads (Google AdMob), anonymous usage and crash statistics (Google Firebase), purchases and app updates through Google Play, and an optional list of our other apps.</p>
 </div>
 
 <h2>What the app uses on your phone, and why</h2>
@@ -40,6 +40,8 @@
 <tr><td>Photos, videos and audio (media access)</td><td>An alternative to all files access: the app then checks only Android's trash for photos, videos and audio.</td></tr>
 <tr><td>Notifications and a foreground service</td><td>To show scan progress while a scan you started keeps running in the background, and to tell you when it's finished.</td></tr>
 <tr><td>Fingerprint, face or screen lock (optional)</td><td>To lock the Vault. Android handles the check; the app never sees your fingerprint, face data or PIN.</td></tr>
+<tr><td>Status folder you pick (Status saver)</td><td>If you use Status saver, you choose a chat app's status folder in Android's own folder picker. The app can then read only that folder, to show the statuses and save the ones you pick (or, with Pro auto-save, all new ones) to Pictures/Statuses or Movies/Statuses. You can remove this access in the app.</td></tr>
+<tr><td>Google account (Drive backup, optional, Pro)</td><td>Only if you turn on Google Drive backup: you choose a Google account, and Android asks you to allow access to the files FileRescue creates in your Drive (the "drive.file" permission). The app cannot see any other Drive files.</td></tr>
 <tr><td>Folders you pick</td><td>When you choose a folder for recovered files or a Vault backup, the app writes only there.</td></tr>
 </table>
 </div>
@@ -50,8 +52,16 @@
 <li>Scan results (file names, sizes, dates and where they were found) are kept in the app's private storage so you can come back to them. Only the two most recent scans are kept.</li>
 <li>Recovered and repaired files are saved as new copies in the Recovered folders (Pictures, Movies, Music or Download) or in a folder you choose. Originals are not changed. Repairs work on a temporary private copy that is deleted afterwards.</li>
 <li>Files you move into the <strong>Vault</strong> are copied into the app's private storage, where other apps can't reach them. They are never uploaded. If you export a Vault backup, a ZIP file is written to the location you pick.</li>
+<li><strong>Safety Net</strong> (optional): when you turn it on, the app keeps a private copy of new photos (and, with Pro, videos and media received in chat apps such as photos, videos, voice notes and documents) in its own storage on your phone, so a file you delete by mistake can be restored. Copies are kept for 7 days (Pro: 30 days) within a size limit you can see, and then removed automatically. Turning Safety Net off deletes all copies. Copies never leave your phone unless you turn on Google Drive backup.</li>
+<li><strong>Reports and reminders:</strong> the weekly report and trash reminders are notifications made on your phone from counts the app keeps locally (for example how many files Safety Net saved). Nothing is sent anywhere. You can turn them off in Settings.</li>
 <li>When you remove files with the storage tools, they go to Android's trash where Android allows it, after Android asks you to confirm. Permanent deletion always asks you first.</li>
 </ul>
+
+<h2>Google Drive backup (Pro, optional)</h2>
+<p>If you turn on Google Drive backup, the app uploads the Safety Net copies (photos, videos and chat media) to a folder called "FileRescue Backup" in <em>your own</em> Google Drive, over an encrypted HTTPS connection to Google, by default only on Wi-Fi. The files go straight from your phone to your Drive; we never receive them or your Google account details, and the app can see only the files it created. You can turn the backup off in the app at any time. Files already uploaded stay in your Drive until you delete them there, and you can remove the app's access in your Google Account under Security › Third-party apps &amp; services. Google stores the files under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>FileRescue Pro</h2>
+<p>FileRescue Pro is a one-time purchase made through Google Play. Google handles the payment; we never see your card or payment details. Google Play tells us the order (product, price, country and an order ID) so the app can unlock Pro on your devices, and Firebase Analytics records that a purchase happened. Pro removes ads.</p>
 
 <h2>Advertising</h2>
 <p>The app is free and shows ads from Google AdMob: a banner on some screens, one ad after a recovery has finished, and optional rewarded ads you can choose to watch before a deep scan, a repair or a very large recovery. AdMob may collect your device's advertising ID, IP address, approximate location and information about ad interactions to show and measure ads, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Where required (for example in the EEA, UK and Switzerland) the app asks for your consent first, and you can change your choice in Settings › Privacy &amp; ad choices. Ads never receive your files or scan results.</p>
@@ -59,20 +69,22 @@
 <h2>Other internet use</h2>
 <ul>
 <li><strong>App updates:</strong> the app asks Google Play whether a newer version exists (you can turn this off in Settings). Updates are installed by Google Play.</li>
+<li><strong>Usage and crash statistics:</strong> the app uses Google Analytics for Firebase and Firebase Crashlytics. They record which screens are opened, events such as "a scan finished" with rounded counts, crash reports, the device model and Android version, and an app-instance identifier. File names, file contents and scan results are never included.</li>
 <li><strong>Our other apps:</strong> the app may download a short list of our other apps to show in More Apps. No information about you or your device is sent with this request. Tapping Install opens Google Play.</li>
 </ul>
 
 <h2>Backups</h2>
-<p>If Android backup is on, only the app's settings (such as theme and scan preferences) are included. Scan results, recovered files and Vault files are not backed up by the app.</p>
+<p>If Android backup is on, only the app's settings (such as theme and scan preferences) are included. Scan results, recovered files, Vault files and Safety Net copies are not part of Android backup. The separate Google Drive backup is described above.</p>
 
 <h2>Sharing</h2>
-<p>We do not collect, sell or share your personal data. The only third party involved is Google (AdMob for ads, Google Play for updates), under their own policies.</p>
+<p>We do not sell your personal data. The only third party involved is Google (AdMob for ads, Firebase for usage and crash statistics, Google Play for purchases and updates, and Google Drive if you turn on the backup), under their own policies.</p>
 
 <h2>Keeping and deleting your data</h2>
 <ul>
 <li>Delete Vault files in the Vault (select them, then Delete).</li>
 <li>Uninstalling the app deletes its scan results and Vault. Android may offer to keep the app's data when you uninstall; if you keep it, it stays on your phone only.</li>
-<li>We have no server copy of anything to delete.</li>
+<li>Turning Safety Net off deletes its copies. Google Drive backups are in your own Drive: delete the "FileRescue Backup" folder there.</li>
+<li>We have no server copy of your files to delete. To ask about analytics data, email us at the address below.</li>
 </ul>
 
 <h2>Children</h2>
