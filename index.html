@@ -26,7 +26,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">FileRescue: Recover Files (package <code>com.mikao.filerescue</code>) · Developer: Mikao · Effective 20 December 2026</p>
+<p class="meta">FileRescue: Recover Files (package <code>com.mikao.filerescue</code>) · Developer: Mikao · Effective 21 December 2026</p>
 
 <div class="card">
 <p><strong>In short:</strong> FileRescue works on your phone. It reads your storage only to find, check, recover, repair and protect files, and it never sends your files or information about them to us. The only exception is the optional Google Drive backup (Pro), which uploads copies to <em>your own</em> Google Drive when you turn it on. Other internet use is for ads (Google AdMob), anonymous usage and crash statistics (Google Firebase), purchases and app updates through Google Play, and an optional list of our other apps.</p>
@@ -42,6 +42,7 @@
 <tr><td>Fingerprint, face or screen lock (optional)</td><td>To lock the Vault. Android handles the check; the app never sees your fingerprint, face data or PIN.</td></tr>
 <tr><td>Status folder you pick (Status saver)</td><td>If you use Status saver, you choose a chat app's status folder in Android's own folder picker. The app can then read only that folder, to show the statuses and save the ones you pick (or, with Pro auto-save, all new ones) to Pictures/Statuses or Movies/Statuses. You can remove this access in the app.</td></tr>
 <tr><td>Google account (Drive backup, optional, Pro)</td><td>Only if you turn on Google Drive backup: you choose a Google account, and Android asks you to allow access to the files FileRescue creates in your Drive (the "drive.file" permission). The app cannot see any other Drive files.</td></tr>
+<tr><td>USB card reader (optional)</td><td>If you plug in a USB card reader and start "Card reader recovery", Android asks you to allow access to that reader. The app then reads the card directly to find files deleted from it. It only reads: nothing is written to the card.</td></tr>
 <tr><td>Folders you pick</td><td>When you choose a folder for recovered files or a Vault backup, the app writes only there.</td></tr>
 </table>
 </div>
@@ -53,6 +54,9 @@
 <li>Recovered and repaired files are saved as new copies in the Recovered folders (Pictures, Movies, Music or Download) or in a folder you choose. Originals are not changed. Repairs work on a temporary private copy that is deleted afterwards.</li>
 <li>Files you move into the <strong>Vault</strong> are copied into the app's private storage, where other apps can't reach them. They are never uploaded. If you export a Vault backup, a ZIP file is written to the location you pick.</li>
 <li><strong>Safety Net</strong> (optional): when you turn it on, the app keeps a private copy of new photos (and, with Pro, videos and media received in chat apps such as photos, videos, voice notes and documents) in its own storage on your phone, so a file you delete by mistake can be restored. Copies are kept for 7 days (Pro: 30 days) within a size limit you can see, and then removed automatically. Turning Safety Net off deletes all copies. Copies never leave your phone unless you turn on Google Drive backup.</li>
+<li><strong>Pocket copies (Pro, optional):</strong> when you turn it on, the app keeps a small copy of each photo in your gallery in its own storage on your phone, so something is left when the photo is deleted. You can remove single copies or all of them in the app. They are never uploaded.</li>
+<li><strong>Delete alert:</strong> the app looks at Android's trash (and how many files are in your gallery's trash folder) on your phone, to notice when many files were deleted at once and offer to put them back. You can turn it off in Settings.</li>
+<li><strong>Prove it:</strong> the test creates two pictures of its own, deletes them, looks for them and removes them at the end. Your own files are not touched.</li>
 <li><strong>Reports and reminders:</strong> the weekly report and trash reminders are notifications made on your phone from counts the app keeps locally (for example how many files Safety Net saved). Nothing is sent anywhere. You can turn them off in Settings.</li>
 <li>When you remove files with the storage tools, they go to Android's trash where Android allows it, after Android asks you to confirm. Permanent deletion always asks you first.</li>
 </ul>
@@ -95,7 +99,7 @@
 </ul>
 
 <h2>Backups</h2>
-<p>If Android backup is on, only the app's settings (such as theme and scan preferences) are included. Scan results, recovered files, Vault files and Safety Net copies are not part of Android backup. The separate Google Drive backup is described above.</p>
+<p>If Android backup is on, only the app's settings (such as theme and scan preferences) are included. Scan results, recovered files, Vault files, Safety Net copies and Pocket copies are not part of Android backup. The separate Google Drive backup is described above.</p>
 
 <h2>Sharing</h2>
 <p>We do not sell your personal data. The only third party involved is Google (AdMob for ads, Firebase for usage and crash statistics, Google Play for purchases and updates, and Google Drive if you turn on the backup), under their own policies. Our product list is hosted by Cloudflare, as described under Product suggestions.</p>
